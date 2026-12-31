@@ -5,25 +5,25 @@ class Smurf < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/clouddrove/smurf/releases/download/v1.4.1/smurf-v1.4.1-darwin-arm64.tar.gz"
-      sha256 "e76c67043eb55231e53b267db2f9adb12517a2ae0c99f7a656907913f6ccb08f"
+      url "https://github.com/clouddrove/smurf/releases/download/v1.5.0/smurf-v1.5.0-darwin-arm64.tar.gz"
+      sha256 "a3e6af5864c7432a2812edc2df9ec58a3086cbf61528f2d94ea1c254cc0bb612"
     end
 
     on_intel do
-      url "https://github.com/clouddrove/smurf/releases/download/v1.4.1/smurf-v1.4.1-darwin-amd64.tar.gz"
-      sha256 "bf75740837c91b738bf5f17a1c38568466297bd7b25b7c84534c98cbda73b859"
+      url "https://github.com/clouddrove/smurf/releases/download/v1.5.0/smurf-v1.5.0-darwin-amd64.tar.gz"
+      sha256 "d6aee535b670e5b982164ce815c114f7922a806869aff52522d6e6eb46cb901e"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/clouddrove/smurf/releases/download/v1.4.1/smurf-v1.4.1-linux-amd64.tar.gz"
-      sha256 "50880871dfdce666be4fe1072d7eea328c8dff77c93c6d69305328bc9cc21657"
+      url "https://github.com/clouddrove/smurf/releases/download/v1.5.0/smurf-v1.5.0-linux-amd64.tar.gz"
+      sha256 "51055c568526f54e6cf62af2666a420780bd842e9c29d98e7f463d35d733e32d"
     end
 
     on_arm do
-      url "https://github.com/clouddrove/smurf/releases/download/v1.4.1/smurf-v1.4.1-linux-arm64.tar.gz"
-      sha256 "9f4006ec9f3d037dc494ba73d0dfa24424a264d37f5f6fac82ab12c101523bf6"
+      url "https://github.com/clouddrove/smurf/releases/download/v1.5.0/smurf-v1.5.0-linux-arm64.tar.gz"
+      sha256 "5308e364b3de5cbb4033c675c6f50a4026e8b922b43d33d7b9070a38cf392aba"
     end
   end
 
